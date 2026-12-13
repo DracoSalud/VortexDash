@@ -4,21 +4,11 @@
 
 **Gestor multi-cuenta ligero para Flyff Universe con macros, espejo de teclas, ahorro de CPU y actualización automática desde GitHub.**
 
-![Versión](https://img.shields.io/badge/Versión-v5.3.4-2ecc71?style=for-the-badge)
+![Versión](https://img.shields.io/badge/Versión-v5.3.5-2ecc71?style=for-the-badge)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Windows%20%7C%20C%23%20WinForms-007acc?style=for-the-badge)
 ![Actualizaciones](https://img.shields.io/badge/Auto--Update-GitHub%20Releases-8e44ad?style=for-the-badge)
 
 </div>
-
----
-
-## 🖼️ Vista previa
-
-> 💡 *Tip:* Sube tus capturas a una carpeta `assets/` o `screenshots/` dentro del repositorio y reemplaza las rutas de abajo para que se vean al instante en la portada.
-
-| Ventana principal (`VortexDash Lite v5.3.4`) | Configuración de macros y espejo |
-| :---: | :---: |
-| `![Ventana Principal](assets/captura-principal.png)` | `![Configuración Macros](assets/captura-macros.png)` |
 
 ---
 
@@ -40,7 +30,7 @@ Pensado para jugar con múltiples cuentas en **Flyff Universe** sin saturar el e
 1. Ve a la pestaña **Releases** de este repositorio (`https://github.com/ikuma93/VortexDash/releases`).
 2. Descarga **`VortexDash.exe`** de la versión más reciente.
 3. Colócalo en una carpeta dedicada (si ya vienes de versiones anteriores, conserva tu carpeta `Perfiles` y tus archivos `.json` de configuración).
-4. Ejecuta **`VortexDash.exe`** y comprueba que el título muestre **VortexDash Lite v5.3.4**.
+4. Ejecuta **`VortexDash.exe`** y comprueba que el título muestre **VortexDash Lite v5.3.5**.
 
 ---
 
