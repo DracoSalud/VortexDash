@@ -34,13 +34,6 @@ Pensado para jugar con múltiples cuentas en **Flyff Universe** sin saturar el e
 
 ---
 
-## 🛠️ Compilación en Visual Studio
-
-1. Abre la solución en **Visual Studio** y verifica que `Form1.cs` esté configurado con la versión deseada (`VersionActualApp = "5.3.4"`).
-2. Selecciona la configuración **Release**.
-3. Compila o publica el proyecto para obtener el ejecutable final (`VortexDash.exe`).
-
----
 
 ## 📌 Notas
 
