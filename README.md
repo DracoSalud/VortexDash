@@ -27,7 +27,7 @@ Pensado para jugar con múltiples cuentas en **Flyff Universe** sin saturar el e
 
 ## 📥 Descarga e instalación
 
-1. Ve a la pestaña **Releases** de este repositorio (`https://github.com/ikuma93/VortexDash/releases`).
+1. Ve a la pestaña **Releases** de este repositorio (`https://github.com/DracoSalud/VortexDash/releases`).
 2. Descarga **`VortexDash.exe`** de la versión más reciente.
 3. Colócalo en una carpeta dedicada (si ya vienes de versiones anteriores, conserva tu carpeta `Perfiles` y tus archivos `.json` de configuración).
 4. Ejecuta **`VortexDash.exe`** y comprueba que el título muestre **VortexDash Lite v5.3.9**.
