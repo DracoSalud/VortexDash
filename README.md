@@ -1,4 +1,5 @@
-<div align="center">
+<div align="center"><img src="https://thedraco.free.nf/wp-content/uploads/2026/12/Gemini_Generated_Image_r6curdr6curdr6cu.jpeg" alt="VortexDash Lite Preview" width="750">
+
 
 # ⚡ VortexDash Lite
 
@@ -7,10 +8,6 @@
 ![Versión](https://img.shields.io/badge/Versión-v5.3.5-2ecc71?style=for-the-badge)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Windows%20%7C%20C%23%20WinForms-007acc?style=for-the-badge)
 ![Actualizaciones](https://img.shields.io/badge/Auto--Update-GitHub%20Releases-8e44ad?style=for-the-badge)
-
-<br><br>
-
-<img src="https://thedraco.free.nf/wp-content/uploads/2026/12/Gemini_Generated_Image_r6curdr6curdr6cu.jpeg" alt="VortexDash Lite Preview" width="750">
 
 </div>
 
